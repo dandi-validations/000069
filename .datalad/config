@@ -1,2 +1,5 @@
 [datalad "dataset"]
 	id = 71779347-9648-48d9-9a1c-7271dc11f3fd
+[datalad "containers.dandi-validation"]
+	image = code/envs/dandi-validation/image
+	cmdexec = apptainer exec --cleanenv {img} {cmd}
